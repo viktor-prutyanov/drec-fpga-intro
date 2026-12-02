@@ -45,3 +45,5 @@ title: "Список материалов"
 | 13  | [Прерывания](https://docs.google.com/presentation/d/1AhmhysUkjTkBYcRMmRyu0DPTk6xIdlfGWmNfT5Ddfa8) | [13_drv_irq](https://github.com/viktor-prutyanov/drec-fpga-intro/tree/master/examples/2026/13_drv_irq) <br> [13_thread_irq](https://github.com/viktor-prutyanov/drec-fpga-intro/tree/master/examples/2026/13_thread_irq) | - | - |
 | 14  | [DMA](https://docs.google.com/presentation/d/1Diczl6a5sxmhyeUJDgvvov8pyJRAn6w5H28Xgfph4c0) | [14_axi_scale](https://github.com/viktor-prutyanov/drec-fpga-intro/tree/master/examples/2026/14_axi_scale) | - | [14_syst_array](https://github.com/viktor-prutyanov/drec-fpga-intro/tree/master/problems/2026/14_syst_array) |
 | 15  | [I/O-когерентность](https://docs.google.com/presentation/d/1Y07PEXh6NiwuTUhioxO4aKS_PbOUyCG8SoMTI0J--xE) | - | - | - |
+| 16a | [AXI (ч.3)](https://docs.google.com/presentation/d/1u2oumz5B_QO9_PscGbqTo-7cCqUkli0Pka4MzABgqiM) | - | - | - |
+| 16b | [NoC (ч.1)](https://docs.google.com/presentation/d/1K50tM6158HjtnPBTsQBvgNVCaQ9eGj4ctLiZ5j5IjDM) | - | - | - |
